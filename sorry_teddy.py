@@ -1,6 +1,6 @@
 # sorry_teddy.py  ·  "For You" — a teddy made of sorry
 # Python + pygame. Every letter you see is a real "sorry" in another language.
-# by @farhann.ahmed__  (Instagram: Arpita Tech AI)
+# by @farhann.ahmed__  (Instagram: farhann.ahmed__)
 #
 # run:   pip install pygame numpy
 #        python sorry_teddy.py
